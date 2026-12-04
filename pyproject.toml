@@ -1,0 +1,15 @@
+[project]
+name = "shopcart"
+version = "0.1.0"
+description = "A tiny shopping cart used to practise CI/CD"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
