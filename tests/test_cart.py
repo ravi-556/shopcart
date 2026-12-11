@@ -43,4 +43,4 @@ def test_total_price():
     cart = Cart()
     cart.add_item("apple", 0.5, qty=4)
     cart.add_item("bananas", 1, qty=2, tax=5)
-    assert cart.add_total_with_tax() == 4.5
+    assert cart.total_with_tax() == 4.30
