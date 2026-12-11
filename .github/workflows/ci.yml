@@ -3,7 +3,7 @@ name: "Run tests on branch push"
 on: 
   push: 
     branches: "main"
-  pull-request:
+  pull_request:
     branches: "main"
 
 
