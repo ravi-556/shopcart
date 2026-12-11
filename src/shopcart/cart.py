@@ -28,7 +28,7 @@ class Cart:
     def subtotal(self):
         return round(sum(i["price"] * i["qty"] for i in self.items.values()), 2)
 
-    def add_total_with_tax(self):
+    def total_with_tax(self):
         total_amount = 0
         for i in self.items.values():
             price = i["price"] * i["qty"]
@@ -36,3 +36,4 @@ class Cart:
             total_amount = total_amount + price_with_tax
 
         return round(total_amount,2)
+    
