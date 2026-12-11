@@ -2,7 +2,9 @@ name: "Run tests on branch push"
 
 on: 
   push: 
-    branches: "run-tests"
+    branches: "main"
+  pull-request:
+    branches: "main"
 
 
 jobs: 
@@ -27,4 +29,4 @@ jobs:
 
       - name: "Run tests"
         run: |
-          python -m pytest
+          python -m pytest -v
