@@ -5,7 +5,7 @@ description = "A tiny shopping cart used to practise CI/CD"
 requires-python = ">=3.10"
 
 [project.optional-dependencies]
-dev = ["pytest"]
+dev = ["pytest", "ruff==0.17.8", "pre-commit"]
 
 [build-system]
 requires = ["setuptools>=61"]
