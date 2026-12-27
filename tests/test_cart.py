@@ -39,6 +39,7 @@ def test_negative_price_rejected():
     with pytest.raises(ValueError):
         Cart().add_item("apple", -1)
 
+
 def test_total_price():
     cart = Cart()
     cart.add_item("apple", 0.5, qty=4)

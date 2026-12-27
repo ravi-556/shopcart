@@ -32,8 +32,7 @@ class Cart:
         total_amount = 0
         for i in self.items.values():
             price = i["price"] * i["qty"]
-            price_with_tax = price + (price * i["tax"]/100)
+            price_with_tax = price + (price * i["tax"] / 100)
             total_amount = total_amount + price_with_tax
 
-        return round(total_amount,2)
-    
+        return round(total_amount, 2)
